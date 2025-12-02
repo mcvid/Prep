@@ -1,5 +1,3 @@
-## ABOUT ME
+## MY GOALS
 
-## Name: #Macheri Naveed
-
-## Age: #16 years
+# I am Looking further at going to Google
